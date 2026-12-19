@@ -7,6 +7,11 @@ reads live simulation state from the game, and renders a click-through overlay
 HUD on top of replay playback: production queues, build order, economy, army
 value, casualties and map control.
 
+> **Alpha version.** This project is still in early development. Some values
+> shown in the panels (production progress, economy estimates, army value,
+> casualties, map control) may be inaccurate or incomplete. Treat the numbers
+> as estimates, not ground truth.
+
 > **Replay playback only.** The shim is read-only and only samples state while
 > a replay is playing. It does not touch live matches.
 

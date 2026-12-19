@@ -10,6 +10,11 @@ SCAR access, and IPC. CoHFramework source was used only as a reference for
 proven patterns (proxy DLL forwarding, export-name resolution, `Scar::GetState`
 capture, `Plat::Input::Poll` game-thread hook, SHA-256 build gate).
 
+> **Alpha version.** This project is still in early development. Some values
+> shown in the panels (production progress, economy estimates, army value,
+> casualties, map control) may be inaccurate or incomplete. Treat the numbers
+> as estimates, not ground truth.
+
 ## Requirements
 
 - **Windows 10 or 11** (64-bit). The app targets .NET 8 WPF, which does not run
