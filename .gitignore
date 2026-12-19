@@ -1,0 +1,20 @@
+# Extracted game data — read from the user's own installation at runtime.
+# Never commit these: they are Relic's assets, not ours.
+*.sgb
+*.sga
+*.rgd
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local scratch output
+_*.txt
+_*.py
+_*.sgb
+
+# Build output
+dist/
+build/
+*.spec
