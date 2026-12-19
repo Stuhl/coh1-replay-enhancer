@@ -11,7 +11,9 @@ permissions:
 
 jobs:
   build:
-    runs-on: windows-latest
+    # windows-2022 ships Visual Studio 2022 (v17); windows-latest now ships
+    # VS 2026 (v18), which the "Visual Studio 17 2022" generator cannot find.
+    runs-on: windows-2022
 
     steps:
       - name: Checkout
