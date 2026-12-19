@@ -306,3 +306,7 @@ Command semantics and object-ID tables are ported from
 `@fknoobs/replay-parser` (ISC), deriving from Sander Dijkstra /
 GameReplays.org CoHRA. MinHook is BSD-2-Clause. See the parent project's
 `docs/UPSTREAM_REFERENCE.md`.
+
+## License
+
+[MIT](../LICENSE)
