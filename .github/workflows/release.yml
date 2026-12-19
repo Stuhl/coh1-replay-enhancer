@@ -23,10 +23,10 @@ jobs:
           dotnet-version: "8.0.x"
 
       - name: Configure shim (Win32)
-        run: cmake -S replay_enhancer/shim -B replay_enhancer/shim/build-msvc -G "Visual Studio 17 2022" -A Win32
+        run: cmake -S replay_enhancer/shim -B replay_enhancer/shim/build-ci -G "Visual Studio 17 2022" -A Win32
 
       - name: Build shim
-        run: cmake --build replay_enhancer/shim/build-msvc --config Release
+        run: cmake --build replay_enhancer/shim/build-ci --config Release
 
       - name: Publish app (single-file, self-contained)
         run: >
@@ -44,7 +44,7 @@ jobs:
           New-Item -ItemType Directory -Force -Path release | Out-Null
           Copy-Item dist/replay_enhancer.exe release/replay_enhancer.exe
           Copy-Item -Recurse dist/Data release/Data
-          Copy-Item replay_enhancer/shim/build-msvc/Release/dsound.dll release/dsound.dll
+          Copy-Item replay_enhancer/shim/build-ci/Release/dsound.dll release/dsound.dll
           Copy-Item replay_enhancer/README.md release/README.md
 
       - name: Zip release bundle
