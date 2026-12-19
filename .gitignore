@@ -19,5 +19,6 @@ dist/
 build/
 *.spec
 replay_enhancer/shim/build-msvc/
+replay_enhancer/shim/build-ci/
 replay_enhancer/app/bin/
 replay_enhancer/app/obj/
