@@ -10,6 +10,12 @@ value, casualties and map control.
 > **Replay playback only.** The shim is read-only and only samples state while
 > a replay is playing. It does not touch live matches.
 
+## Preview
+
+![In-game overlay showing the production panel and army bar](assets/preview-1.PNG)
+
+![Desktop app overview with getting started and hotkeys](assets/preview-2.PNG)
+
 ## Features
 
 - **Production panel** — units, buildings and upgrades currently in progress,
