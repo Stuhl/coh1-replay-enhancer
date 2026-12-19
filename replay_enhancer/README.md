@@ -31,7 +31,7 @@ capture, `Plat::Input::Poll` game-thread hook, SHA-256 build gate).
 
 1. Download `replay_enhancer-win64.zip` from the latest GitHub release and
    extract it (it contains `replay_enhancer.exe`, `Data/`, `dsound.dll` and
-   `README.md`).
+   `README.txt`).
 2. Copy `dsound.dll` beside `RelicCOH.exe` (keep a backup of the original as
    `dsound.dll.original`), or run `replay_enhancer/deploy_shim.ps1 -GameDir
    "<your CoH1 folder>"`.

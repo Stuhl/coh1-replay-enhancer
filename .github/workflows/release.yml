@@ -47,7 +47,7 @@ jobs:
           Copy-Item dist/replay_enhancer.exe release/replay_enhancer.exe
           Copy-Item -Recurse dist/Data release/Data
           Copy-Item replay_enhancer/shim/build-ci/Release/dsound.dll release/dsound.dll
-          Copy-Item replay_enhancer/README.md release/README.md
+          Copy-Item replay_enhancer/README.md release/README.txt
 
       - name: Zip release bundle
         shell: pwsh
@@ -67,5 +67,5 @@ jobs:
             replay_enhancer-win64.zip
             release/replay_enhancer.exe
             release/dsound.dll
-            release/README.md
+            release/README.txt
           generate_release_notes: true

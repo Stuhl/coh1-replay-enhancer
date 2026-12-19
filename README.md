@@ -48,7 +48,8 @@ value, casualties and map control.
 ## Quick start
 
 1. Download `replay_enhancer-win64.zip` from the
-   [latest release](../../releases/latest) and extract it.
+   [latest release](../../releases/latest) and extract it (it contains
+   `replay_enhancer.exe`, `Data/`, `dsound.dll` and `README.txt`).
 2. Copy `dsound.dll` beside `RelicCOH.exe` (keep a backup of the original as
    `dsound.dll.original`), or run `replay_enhancer/deploy_shim.ps1 -GameDir
    "<your CoH1 folder>"`.
